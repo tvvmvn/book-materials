@@ -1,0 +1,14 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     "/Users/jintaemin/workspace/정보처리기사 이패스/book-materials/dsa/hash_table/map/main"
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _hashFunction, symObjAddr: 0x0, symBinAddr: 0x1000009D0, symSize: 0x50 }
+  - { offset: 0x9B, size: 0x8, addend: 0x0, symName: _hashFunction, symObjAddr: 0x0, symBinAddr: 0x1000009D0, symSize: 0x50 }
+  - { offset: 0xD1, size: 0x8, addend: 0x0, symName: _initHashMap, symObjAddr: 0x50, symBinAddr: 0x100000A20, symSize: 0x40 }
+  - { offset: 0x111, size: 0x8, addend: 0x0, symName: _put, symObjAddr: 0x90, symBinAddr: 0x100000A60, symSize: 0x110 }
+  - { offset: 0x17B, size: 0x8, addend: 0x0, symName: _get, symObjAddr: 0x1A0, symBinAddr: 0x100000B70, symSize: 0x80 }
+  - { offset: 0x1CD, size: 0x8, addend: 0x0, symName: _removeEntry, symObjAddr: 0x220, symBinAddr: 0x100000BF0, symSize: 0xC0 }
+  - { offset: 0x229, size: 0x8, addend: 0x0, symName: _freeHashMap, symObjAddr: 0x2E0, symBinAddr: 0x100000CB0, symSize: 0x80 }
+  - { offset: 0x2A1, size: 0x8, addend: 0x0, symName: _printHashMap, symObjAddr: 0x360, symBinAddr: 0x100000D30, symSize: 0xB0 }
+  - { offset: 0x2FD, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x410, symBinAddr: 0x100000DE0, symSize: 0x10B }
+...
