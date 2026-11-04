@@ -1,0 +1,11 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     "/Users/jintaemin/workspace/정보처리기사 이패스/book-materials/dsa/graph/advance/main"
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _initGraph, symObjAddr: 0x0, symBinAddr: 0x100000CC0, symSize: 0x70 }
+  - { offset: 0x4D, size: 0x8, addend: 0x0, symName: _initGraph, symObjAddr: 0x0, symBinAddr: 0x100000CC0, symSize: 0x70 }
+  - { offset: 0xA9, size: 0x8, addend: 0x0, symName: _addVertex, symObjAddr: 0x70, symBinAddr: 0x100000D30, symSize: 0x40 }
+  - { offset: 0xE9, size: 0x8, addend: 0x0, symName: _addEdge, symObjAddr: 0xB0, symBinAddr: 0x100000D70, symSize: 0x60 }
+  - { offset: 0x137, size: 0x8, addend: 0x0, symName: _printGraph, symObjAddr: 0x110, symBinAddr: 0x100000DD0, symSize: 0x100 }
+  - { offset: 0x1AF, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x210, symBinAddr: 0x100000ED0, symSize: 0xC3 }
+...
