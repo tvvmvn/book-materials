@@ -1,13 +1,13 @@
 ---
 triple:          'x86_64-apple-darwin'
-binary-path:     "/Users/jintaemin/workspace/정보처리기사 이패스/book-materials/c-tutorials/ch10dsa/queue/main"
+binary-path:     "/Users/jintaemin/workspace/정보처리기사 이패스/book-materials/dsa/queue/main"
 relocations:
-  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100000C30, symSize: 0xD0 }
-  - { offset: 0x41, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100000C30, symSize: 0xD0 }
-  - { offset: 0x69, size: 0x8, addend: 0x0, symName: _enqueue, symObjAddr: 0xD0, symBinAddr: 0x100000D00, symSize: 0x80 }
-  - { offset: 0x9B, size: 0x8, addend: 0x0, symName: _printQueue, symObjAddr: 0x150, symBinAddr: 0x100000D80, symSize: 0x90 }
-  - { offset: 0xDB, size: 0x8, addend: 0x0, symName: _dequeue, symObjAddr: 0x1E0, symBinAddr: 0x100000E10, symSize: 0x90 }
-  - { offset: 0x111, size: 0x8, addend: 0x0, symName: _peek, symObjAddr: 0x270, symBinAddr: 0x100000EA0, symSize: 0x60 }
-  - { offset: 0x139, size: 0x8, addend: 0x0, symName: _isEmpty, symObjAddr: 0x2D0, symBinAddr: 0x100000F00, symSize: 0x20 }
-  - { offset: 0x161, size: 0x8, addend: 0x0, symName: _size, symObjAddr: 0x2F0, symBinAddr: 0x100000F20, symSize: 0x11 }
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _isEmpty, symObjAddr: 0x0, symBinAddr: 0x100000C30, symSize: 0x20 }
+  - { offset: 0x41, size: 0x8, addend: 0x0, symName: _isEmpty, symObjAddr: 0x0, symBinAddr: 0x100000C30, symSize: 0x20 }
+  - { offset: 0x69, size: 0x8, addend: 0x0, symName: _size, symObjAddr: 0x20, symBinAddr: 0x100000C50, symSize: 0x20 }
+  - { offset: 0x91, size: 0x8, addend: 0x0, symName: _enqueue, symObjAddr: 0x40, symBinAddr: 0x100000C70, symSize: 0x80 }
+  - { offset: 0xC3, size: 0x8, addend: 0x0, symName: _dequeue, symObjAddr: 0xC0, symBinAddr: 0x100000CF0, symSize: 0x90 }
+  - { offset: 0xF9, size: 0x8, addend: 0x0, symName: _peek, symObjAddr: 0x150, symBinAddr: 0x100000D80, symSize: 0x60 }
+  - { offset: 0x121, size: 0x8, addend: 0x0, symName: _printQueue, symObjAddr: 0x1B0, symBinAddr: 0x100000DE0, symSize: 0x90 }
+  - { offset: 0x161, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x240, symBinAddr: 0x100000E70, symSize: 0xC1 }
 ...

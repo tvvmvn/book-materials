@@ -56,13 +56,6 @@ int main() {
   // 연결리스트 순회
   printList(node1);
 
-  // 메모리 해제
-  free(node1);
-  free(node2);
-  free(node3);
-  free(node4);
-  free(node5);
-
   return 0;
 }
 

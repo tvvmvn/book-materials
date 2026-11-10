@@ -82,12 +82,6 @@ int main() {
   printf("\nAfter deletion:\n");
   traverseAndPrint(node1);
 
-  // 
-  free(node1);
-  free(node2);
-  free(node3);
-  free(node5);
-
   return 0;
 }
 

@@ -99,9 +99,6 @@ int main() {
 
   return 0;
 }
-
-
-// 출력 결과
 // Stack: A B C 
 // Pop: C
 // Peek: B

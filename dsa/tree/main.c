@@ -24,7 +24,7 @@ TreeNode* createNewNode(char data) {
   return newNode;
 }
 
-// 노드를 전위 순회(Preorder)하는 함수 
+// 트리를 전위 순회(Preorder)하는 함수 
 void preOrderTraversal(TreeNode* root) {
   if (root == NULL) {
     return;
@@ -60,17 +60,6 @@ int main() {
   // 트리 순회
   preOrderTraversal(root);
 
-  // 메모리 해제
-  free(nodeG);
-  free(nodeF);
-  free(nodeE);
-  free(nodeB);
-  free(nodeC);
-  free(nodeD);
-  free(nodeA);
-  free(root);
-
   return 0;
 }
-
 // R, A, C, D, B, E, F, G, 

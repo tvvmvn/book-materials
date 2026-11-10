@@ -76,12 +76,6 @@ int main() {
   printf("\nAfter insertion:\n");
   traverseAndPrint(node1);
 
-  free(node1);
-  free(node2);
-  free(node3);
-  free(node4);
-  free(newNode);
-
   return 0;
 }
 
