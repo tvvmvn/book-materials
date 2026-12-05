@@ -1,0 +1,9 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     "/Users/jintaemin/workspace/정보처리기사 이패스/기출문제 자료/exam codes/C/260310/260317/main"
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _bump, symObjAddr: 0x0, symBinAddr: 0x100000EC0, symSize: 0x30 }
+  - { offset: 0x41, size: 0x8, addend: 0x0, symName: _bump, symObjAddr: 0x0, symBinAddr: 0x100000EC0, symSize: 0x30 }
+  - { offset: 0x69, size: 0x8, addend: 0x0, symName: _run, symObjAddr: 0x30, symBinAddr: 0x100000EF0, symSize: 0x50 }
+  - { offset: 0xBB, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x80, symBinAddr: 0x100000F40, symSize: 0x56 }
+...
